@@ -1,0 +1,19 @@
+[package]
+name = "smooth-platform"
+description = "Pop!_OS / Linux / COSMIC Wayland platform integration for Smooth"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+smooth-core.workspace = true
+chrono.workspace = true
+libc.workspace = true
+image.workspace = true
+resvg.workspace = true
+usvg.workspace = true
+tiny-skia.workspace = true
+serde.workspace = true
+serde_json.workspace = true

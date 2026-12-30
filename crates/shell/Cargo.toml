@@ -1,0 +1,29 @@
+[package]
+name = "smooth-shell"
+description = "Smooth Pop for Pop!_OS & Linux Wayland: a floating bar of glass islands and a pill that grows into whatever you need"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "smooth"
+path = "src/main.rs"
+
+[dependencies]
+smooth-core.workspace = true
+smooth-motion.workspace = true
+smooth-compose.workspace = true
+smooth-platform.workspace = true
+serde_json.workspace = true
+tiny-skia.workspace = true
+smithay-client-toolkit.workspace = true
+wayland-client.workspace = true
+wayland-protocols.workspace = true
+wayland-protocols-wlr.workspace = true
+cosmic-protocols.workspace = true
+calloop.workspace = true
+calloop-wayland-source.workspace = true
+xkeysym.workspace = true
+libc.workspace = true
