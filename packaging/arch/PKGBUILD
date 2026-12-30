@@ -1,0 +1,64 @@
+# Maintainer: Smooth Pop Contributors
+pkgname=smooth-pop
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Floating glass islands and dynamic pill Wayland shell for COSMIC, Hyprland, Sway & KDE"
+arch=('x86_64')
+url="https://github.com/ngonam0710/smooth-pop"
+license=('GPL-3.0-or-later')
+depends=('glibc' 'gcc-libs' 'libxkbcommon')
+makedepends=('cargo')
+optdepends=(
+  'wl-clipboard: clipboard history and copy/paste integration'
+  'playerctl: MPRIS2 live music controls in the dynamic pill'
+  'pipewire: audio volume and per-app mixer support'
+  'networkmanager: Wi-Fi quick settings management'
+  'bluez-utils: Bluetooth quick settings management'
+)
+source=()
+
+build() {
+  cd "${startdir}/../.."
+  cargo build --release --locked
+  ./target/release/smooth --export-icons "${srcdir}/icons"
+}
+
+package() {
+  cd "${startdir}/../.."
+  install -Dm755 "target/release/smooth" "${pkgdir}/usr/bin/smooth-pop"
+  ln -sf smooth-pop "${pkgdir}/usr/bin/smooth"
+
+  install -d "${pkgdir}/usr/share/icons"
+  cp -r "${srcdir}/icons/hicolor" "${pkgdir}/usr/share/icons/"
+
+  install -Dm644 /dev/stdin "${pkgdir}/usr/share/applications/smooth-pop.desktop" <<'EOF'
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Smooth Pop
+GenericName=Desktop Shell & Dynamic Pill
+Comment=Floating glass islands and dynamic pill shell for Linux Wayland
+Comment[vi]=Thanh đảo kính nổi và nút trung tâm thông minh cho Linux Wayland
+Exec=/usr/bin/smooth-pop
+TryExec=/usr/bin/smooth-pop
+Icon=smooth-pop
+Terminal=false
+Categories=System;Utility;DesktopSettings;
+Keywords=smooth;pop;cosmic;hyprland;sway;taskbar;dock;panel;pill;wayland;
+StartupNotify=false
+StartupWMClass=smooth-pop
+Actions=TryMode;Settings;Quit;
+
+[Desktop Action TryMode]
+Name=Run Alongside Existing Panel (--try)
+Exec=/usr/bin/smooth-pop --try
+
+[Desktop Action Settings]
+Name=Smooth Pop Settings
+Exec=/usr/bin/smooth-pop --toggle settings
+
+[Desktop Action Quit]
+Name=Quit Smooth Pop
+Exec=/usr/bin/smooth-pop --quit
+EOF
+}

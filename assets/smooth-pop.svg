@@ -1,0 +1,153 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep Pop!_OS COSMIC Midnight Nebula Base -->
+    <linearGradient id="bg_base" x1="48" y1="32" x2="464" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E1940"/>
+      <stop offset="0.48" stop-color="#13162D"/>
+      <stop offset="1" stop-color="#0B1626"/>
+    </linearGradient>
+    <!-- Ambient Nebula Glows -->
+    <radialGradient id="glow_violet" cx="384" cy="116" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow_cyan" cx="128" cy="404" r="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.36"/>
+      <stop offset="0.6" stop-color="#0EA5E9" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow_center" cx="256" cy="236" r="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C084FC" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Squircle Outer Rim -->
+    <linearGradient id="rim_outer" x1="64" y1="36" x2="448" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <!-- Cosmic Orbit Arc -->
+    <linearGradient id="orbit_grad" x1="88" y1="308" x2="428" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.15"/>
+      <stop offset="0.35" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="0.72" stop-color="#C084FC" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <!-- 4 Sculpted Smooth Pop Drops -->
+    <!-- Top-Left Drop: Iris Violet -->
+    <linearGradient id="drop_tl" x1="150" y1="118" x2="236" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <!-- Bottom-Right Drop: Pop!_OS Cyan -> Teal -->
+    <linearGradient id="drop_br" x1="270" y1="224" x2="356" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.55" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+    <!-- Bottom-Left Drop: Frosted Sky Glass -->
+    <linearGradient id="drop_bl" x1="150" y1="224" x2="236" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#7DD3FC" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0.85"/>
+    </linearGradient>
+    <!-- Top-Right "POP!" Rising Drop: Vibrant Sunset Coral -> Magenta -> Gold Spark -->
+    <linearGradient id="drop_pop" x1="278" y1="92" x2="378" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE047"/>
+      <stop offset="0.38" stop-color="#FB923C"/>
+      <stop offset="0.78" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <!-- Floating Glass Dynamic Pill Bar at Bottom -->
+    <linearGradient id="pill_glass" x1="256" y1="348" x2="256" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#C4B5FD" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="pill_rim" x1="104" y1="348" x2="408" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="pill_wave" x1="184" y1="386" x2="334" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Squircle Base & Nebula Lighting -->
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#bg_base)"/>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#glow_violet)"/>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#glow_cyan)"/>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#glow_center)"/>
+  <rect x="30" y="30" width="452" height="452" rx="110" stroke="url(#rim_outer)" stroke-width="4"/>
+
+  <!-- 2. Subtle Cosmic Starfield & 4-Point Sparkles -->
+  <circle cx="112" cy="116" r="3.5" fill="#E0F2FE" fill-opacity="0.7"/>
+  <circle cx="412" cy="296" r="3" fill="#DDD6FE" fill-opacity="0.65"/>
+  <circle cx="132" cy="304" r="2.5" fill="#99F6E4" fill-opacity="0.6"/>
+  <!-- Top-left 4-point star -->
+  <path d="M108 158L111.5 168.5L122 172L111.5 175.5L108 186L104.5 175.5L94 172L104.5 168.5L108 158Z" fill="#5EEAD4" fill-opacity="0.88"/>
+  <!-- Top-right cosmic pop star -->
+  <path d="M404 94L408.5 107.5L422 112L408.5 116.5L404 130L399.5 116.5L386 112L399.5 107.5L404 94Z" fill="#FDE047" fill-opacity="0.95"/>
+
+  <!-- 3. Sweeping Pop!_OS Cosmic Orbit Ring -->
+  <path d="M88 286C72 246 134 184 236 144C338 104 426 102 440 140C452 174 398 228 308 268"
+        stroke="url(#orbit_grad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 0"/>
+
+  <!-- 4. Soft Contact Shadows Under the 4 Glass Drops -->
+  <rect x="150" y="130" width="88" height="88" rx="33" fill="#050711" fill-opacity="0.38"/>
+  <rect x="150" y="234" width="88" height="88" rx="33" fill="#050711" fill-opacity="0.38"/>
+  <rect x="268" y="234" width="88" height="88" rx="33" fill="#050711" fill-opacity="0.38"/>
+  <rect x="282" y="108" width="92" height="92" rx="35" transform="rotate(-10 328 154)" fill="#050711" fill-opacity="0.42"/>
+
+  <!-- 5. The 4 Sculpted Smooth Pop Drops -->
+  <!-- Top-Left Drop -->
+  <rect x="150" y="120" width="88" height="88" rx="33" fill="url(#drop_tl)"/>
+  <rect x="151.5" y="121.5" width="85" height="85" rx="31.5" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="3"/>
+  <!-- Bottom-Left Drop -->
+  <rect x="150" y="224" width="88" height="88" rx="33" fill="url(#drop_bl)"/>
+  <rect x="151.5" y="225.5" width="85" height="85" rx="31.5" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="3"/>
+  <!-- Bottom-Right Drop -->
+  <rect x="268" y="224" width="88" height="88" rx="33" fill="url(#drop_br)"/>
+  <rect x="269.5" y="225.5" width="85" height="85" rx="31.5" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="3"/>
+
+  <!-- Top-Right "Pop!" Levitating Drop (tilted & lifted with motion trail dots) -->
+  <circle cx="274" cy="204" r="6" fill="#F472B6" fill-opacity="0.72"/>
+  <circle cx="262" cy="215" r="3.5" fill="#A78BFA" fill-opacity="0.55"/>
+  <g transform="rotate(-10 328 144)">
+    <rect x="282" y="98" width="92" height="92" rx="35" fill="url(#drop_pop)"/>
+    <rect x="283.5" y="99.5" width="89" height="89" rx="33.5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3"/>
+    <!-- Inner specular highlight -->
+    <path d="M304 114H352C358 114 362 118 362 123C362 125 359 126 353 126H304C298 126 295 125 295 122C295 117 299 114 304 114Z"
+          fill="#FFFFFF" fill-opacity="0.42"/>
+  </g>
+
+  <!-- 6. Signature Floating Glass Dynamic Pill & Mini Side Islands -->
+  <!-- Shadow under bar -->
+  <rect x="140" y="362" width="232" height="72" rx="36" fill="#04060E" fill-opacity="0.48"/>
+  <!-- Left mini glass island -->
+  <rect x="82" y="362" width="46" height="56" rx="23" fill="url(#pill_glass)" stroke="url(#pill_rim)" stroke-width="2.5"/>
+  <circle cx="105" cy="390" r="8" fill="#5EEAD4"/>
+  <!-- Center Dynamic Pill -->
+  <rect x="142" y="352" width="228" height="72" rx="36" fill="#13172E" fill-opacity="0.72"/>
+  <rect x="142" y="352" width="228" height="72" rx="36" fill="url(#pill_glass)" stroke="url(#pill_rim)" stroke-width="3"/>
+  <!-- Live music/AI pulse inside the Dynamic Pill -->
+  <circle cx="182" cy="388" r="10" fill="#A78BFA"/>
+  <rect x="208" y="379" width="10" height="18" rx="5" fill="url(#pill_wave)"/>
+  <rect x="226" y="371" width="10" height="34" rx="5" fill="url(#pill_wave)"/>
+  <rect x="244" y="366" width="10" height="44" rx="5" fill="url(#pill_wave)"/>
+  <rect x="262" y="374" width="10" height="28" rx="5" fill="url(#pill_wave)"/>
+  <rect x="280" y="380" width="10" height="16" rx="5" fill="url(#pill_wave)"/>
+  <rect x="306" y="382" width="36" height="12" rx="6" fill="#E2E8F0" fill-opacity="0.78"/>
+  <!-- Right mini glass island -->
+  <rect x="384" y="362" width="46" height="56" rx="23" fill="url(#pill_glass)" stroke="url(#pill_rim)" stroke-width="2.5"/>
+  <circle cx="407" cy="390" r="8" fill="#F472B6"/>
+</svg>

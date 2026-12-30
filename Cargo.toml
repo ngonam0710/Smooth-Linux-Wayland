@@ -1,0 +1,56 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/motion",
+  "crates/shapes",
+  "crates/core",
+  "crates/compose",
+  "crates/platform",
+  "crates/shell",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90"
+license = "GPL-3.0-only"
+authors = ["Smooth contributors"]
+
+[workspace.dependencies]
+smooth-shapes = { path = "crates/shapes" }
+smooth-core = { path = "crates/core" }
+smooth-motion = { path = "crates/motion" }
+smooth-compose = { path = "crates/compose" }
+smooth-platform = { path = "crates/platform" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1" }
+chrono = { version = "0.4", default-features = true }
+libc = "0.2"
+tiny-skia = "0.11.4"
+ab_glyph = "0.2.33"
+resvg = { version = "0.44.0", default-features = false }
+usvg = { version = "0.44.0", default-features = false }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp", "ico", "bmp"] }
+smithay-client-toolkit = { version = "0.19.2", default-features = false, features = ["calloop"] }
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client", "staging", "unstable"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+cosmic-protocols = { version = "0.2.0", default-features = false, features = ["client"] }
+calloop = "0.13.0"
+calloop-wayland-source = "0.3.0"
+xkeysym = "0.2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = 3
+panic = "unwind"
+strip = true
+
+[profile.fast]
+inherits = "release"
+lto = false
+codegen-units = 16
+opt-level = 2
+strip = false
+incremental = true
